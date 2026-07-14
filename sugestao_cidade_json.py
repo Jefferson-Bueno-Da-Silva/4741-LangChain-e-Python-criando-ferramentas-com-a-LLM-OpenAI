@@ -24,7 +24,7 @@ parser = JsonOutputParser(pydantic_object=CitySuggestion)
 
 prompt_cidade = PromptTemplate(
     template="""
-    Faça a sugestao de uma cidade de acordo com o meu interesse, {interest}.
+    Faça a sugestao de uma cidade de acordo com o meu interesse:{interest}.
     {response_format_instructions}
     """,
     input_variables=["interest"],
